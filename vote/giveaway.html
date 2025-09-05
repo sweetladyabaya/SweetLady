@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تصويت</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <div class="voting-panel">
+            <h1 class="title">التصويت</h1>
+            <div class="buttons-container">
+                <button class="vote-button" onclick="handleVote('Fatima almansoori')">
+                    Fatima almansoori
+                </button>
+                <button class="vote-button" onclick="handleVote('Sara alzaabi')">
+                    Sara alzaabi
+                </button>
+                <button class="vote-button" onclick="handleVote('Mahra alkaabi')">
+                    Mahra alkaabi
+                </button>
+                <button class="vote-button" onclick="handleVote('Mariam Hassan')">
+                    Mariam Hassan
+                </button>
+                <button class="vote-button" onclick="handleVote('Sougha Alnaqbi')">
+                    Sougha Alnaqbi
+                </button>
+                <button class="vote-button" onclick="handleVote('Hamda Aljneibi')">
+                    Hamda Aljneibi
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function handleVote(name) {
+            // Show thank you alert
+            alert(`شكراً لتصويتك لـ ${name}!`);
+            
+            // Show Instagram follow confirmation
+            const followInstagram = confirm("تابعنا على انستقرام لمزيد من المسابقات والعروض");
+            
+            if (followInstagram) {
+                // Redirect to Instagram
+                window.open('https://www.instagram.com/sweetlady_abaya/', '_blank');
+            }
+            // If cancel, stay on the page (no action needed)
+        }
+    </script>
+</body>
+</html>
